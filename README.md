@@ -11,12 +11,13 @@ Computer Science student at **Rowan University** (Glassboro, NJ), graduating Dec
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**Class Schedule Builder**](https://github.com/twaheer-rashid/class-schedule-builder) · [live demo](https://twaheer-rashid.github.io/class-schedule-builder/) | Finds every clash-free class schedule from your course sections and ranks them, using backtracking search | React, JavaScript, Vitest, GitHub Actions |
+| [**TruckGo**](https://github.com/twaheer-rashid/truckgo) | Freight load board that flags whether an offered rate is below market for the lane, with a booking workflow that prevents double-booking | Python, FastAPI, SQLite, pytest, Docker |
 | [**FitMe**](https://github.com/twaheer-rashid/FitMe) | Full-stack fitness tracker with accounts, workout logging and a weekly goal dashboard | React, Node.js, Express, MongoDB, JWT |
 | [**Event Ticketing System**](https://github.com/twaheer-rashid/Simplified_Ticketing_Project) | Event listings, seat selection and booking with double-booking protection | PHP, MySQL |
 
 ### Tech
 
 **Languages:** Python · JavaScript · Java · C/C++ · PHP · SQL  
-**Web:** React · Node.js · Express · REST APIs · HTML/CSS  
+**Web:** React · Node.js · Express · FastAPI · REST APIs · HTML/CSS  
 **Data:** Pandas · NumPy · Matplotlib · Jupyter · MongoDB · MySQL  
-**Tools:** Git · GitHub Actions · Jest · Vitest
+**Tools:** Git · GitHub Actions · Docker · pytest · Jest · Vitest
