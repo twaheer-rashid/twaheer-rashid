@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Twaheer (Tre) 👋
 
-<!--
-**twaheer-rashid/twaheer-rashid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Rowan University** (Glassboro, NJ), graduating December 2027. I like building practical tools that solve problems I've actually run into, from class registration to freight logistics.
 
-Here are some ideas to get you started:
+- 🔭 Looking for a **Summer 2027 software engineering, data or IT internship**
+- 🌍 From Tanzania; before Rowan I worked in carrier sales for a freight company and in client support for a tech platform
+- 📫 twaheersalim82@gmail.com · [LinkedIn](https://www.linkedin.com/in/twaheer-rashid-a232703aa)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**Class Schedule Builder**](https://github.com/twaheer-rashid/class-schedule-builder) · [live demo](https://twaheer-rashid.github.io/class-schedule-builder/) | Finds every clash-free class schedule from your course sections and ranks them, using backtracking search | React, JavaScript, Vitest, GitHub Actions |
+| [**FitMe**](https://github.com/twaheer-rashid/FitMe) | Full-stack fitness tracker with accounts, workout logging and a weekly goal dashboard | React, Node.js, Express, MongoDB, JWT |
+| [**Event Ticketing System**](https://github.com/twaheer-rashid/Simplified_Ticketing_Project) | Event listings, seat selection and booking with double-booking protection | PHP, MySQL |
+
+### Tech
+
+**Languages:** Python · JavaScript · Java · C/C++ · PHP · SQL  
+**Web:** React · Node.js · Express · REST APIs · HTML/CSS  
+**Data:** Pandas · NumPy · Matplotlib · Jupyter · MongoDB · MySQL  
+**Tools:** Git · GitHub Actions · Jest · Vitest
